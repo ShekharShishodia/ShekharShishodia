@@ -1,128 +1,171 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0D1117,45:161B22,100:7C3AED&text=Shekhar%20Shishodia&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Engineer&descSize=22&descAlignY=58&descColor=A78BFA" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:161B22,100:7C3AED&text=Shekhar%20Shishodia&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Engineer&descSize=20&descAlignY=58&descColor=A78BFA" width="100%" alt="Shekhar Shishodia - AI & ML Engineer"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=AI+%26+ML+Engineer;Machine+Learning+%7C+Cloud+%7C+DevOps;Building+Intelligent+%26+Scalable+Systems;Automate+%E2%80%A2+Deploy+%E2%80%A2+Learn+%E2%80%A2+Scale" />
+# 🧠 Shekhar Shishodia
 
-<br/><br/>
+### AI & ML Engineer
+
+**Artificial Intelligence • Machine Learning • Cloud • DevOps • Agile**
+
+<br/>
 
 <a href="https://github.com/doombits">
-<img src="https://img.shields.io/badge/GitHub-doombits-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-doombits-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-<img src="https://img.shields.io/badge/AI%20%26%20ML-Engineer-7C3AED?style=for-the-badge&logo=ai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloud%20%26%20DevOps-Engineer-00C2FF?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agile-Development-22C55E?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/AI%20%26%20ML-Engineer-7C3AED?style=for-the-badge" alt="AI ML Engineer"/>
+
+<img src="https://img.shields.io/badge/Cloud%20%26%20DevOps-Engineer-00C2FF?style=for-the-badge" alt="Cloud DevOps Engineer"/>
+
+<img src="https://img.shields.io/badge/Agile-Development-22C55E?style=for-the-badge" alt="Agile Development"/>
 
 </div>
 
 ---
 
-## 🧠 About Me
+## 👋 About Me
 
-Hi, I'm **Shekhar Shishodia** — an **AI & ML Engineer** passionate about building intelligent, scalable, and production-ready systems.
+I'm **Shekhar Shishodia**, an **AI & ML Engineer** focused on building intelligent, scalable, and production-ready applications.
 
-My work sits at the intersection of:
+I combine **Artificial Intelligence, Machine Learning, Cloud Engineering, DevOps, and Agile practices** to take projects from an idea to a reliable production system.
 
 ```text
-Artificial Intelligence
-        ↓
-Machine Learning
-        ↓
-Cloud Engineering
-        ↓
-DevOps & Automation
-        ↓
-Agile Product Development
+🧠 AI / ML
+     ↓
+🛠️ Development
+     ↓
+🐳 Containerization
+     ↓
+⚙️ CI/CD Automation
+     ↓
+☁️ Cloud Deployment
+     ↓
+📊 Monitoring
+     ↓
+🚀 Continuous Improvement
 ```
 
-I enjoy turning ideas into **real-world AI solutions**, deploying them through modern cloud infrastructure, and automating the journey from **development → deployment → monitoring**.
-
-> **Think → Build → Automate → Deploy → Improve**
+> **Build Intelligent. Deploy Reliably. Improve Continuously.**
 
 ---
 
-## ⚡ What I Bring
+## 🧠 AI & Machine Learning
 
 <div align="center">
 
-|     🧠 AI & ML    |       ☁️ Cloud       |  ⚙️ DevOps |        🚀 Agile        |
-| :---------------: | :------------------: | :--------: | :--------------------: |
-|  Machine Learning |          AWS         |   Docker   |          Scrum         |
-|    AI Solutions   | Cloud Infrastructure |    CI/CD   |     Sprint Planning    |
-| Model Development |   Scalable Systems   | Kubernetes |      Collaboration     |
-|  Data Processing  |   Cloud Deployment   | Automation | Continuous Improvement |
-|  Model Deployment |    Infrastructure    | Monitoring |     Agile Delivery     |
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Python PyTorch TensorFlow"/>
 
 </div>
 
+### Focus Areas
+
+* 🤖 Machine Learning
+* 🧠 Artificial Intelligence
+* 📊 Data Processing
+* 🔬 Model Development
+* 🚀 Model Deployment
+* ⚙️ MLOps
+* 🔄 ML Automation
+
 ---
 
-## 🛠️ Technology Stack
+## ☁️ Cloud & Infrastructure
 
 <div align="center">
 
-### 🧠 Artificial Intelligence & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
-
-<br/><br/>
-
-### ☁️ Cloud & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=aws,terraform" />
-
-<br/><br/>
-
-### ⚙️ DevOps & Automation
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,jenkins,gitlab,linux" />
-
-<br/><br/>
-
-### 📊 Monitoring & Observability
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" />
-
-<br/><br/>
-
-### 💻 Development
-
-<img src="https://skillicons.dev/icons?i=python,cpp,js,nodejs,git,github" />
+<img src="https://skillicons.dev/icons?i=aws,terraform" alt="AWS Terraform"/>
 
 </div>
 
+```text
+☁️ AWS
+🏗️ Infrastructure as Code
+🔐 Cloud Infrastructure
+📦 Scalable Deployments
+⚡ Infrastructure Automation
+```
+
 ---
 
-## 🚀 What I Do
+## ⚙️ DevOps & Automation
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,git,github,docker,kubernetes" alt="Linux Git GitHub Docker Kubernetes"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab" alt="GitHub Actions Jenkins GitLab"/>
+
+</div>
 
 ```text
-🧠 AI / ML Engineering
-   ├── Machine Learning
-   ├── Model Development
-   ├── Model Deployment
-   └── Intelligent Applications
-
-☁️ Cloud Engineering
-   ├── AWS
-   ├── Cloud Infrastructure
-   ├── Scalable Deployments
-   └── Infrastructure as Code
-
-⚙️ DevOps Engineering
-   ├── Docker
-   ├── Kubernetes
-   ├── CI/CD
-   ├── Automation
-   └── Monitoring
-
-🔄 Agile Development
-   ├── Scrum
-   ├── Sprint Planning
-   ├── Iterative Development
-   └── Continuous Improvement
+🐧 Linux
+🐳 Docker
+☸️ Kubernetes
+🔄 GitHub Actions
+⚙️ Jenkins
+🦊 GitLab CI/CD
+🔧 Git
 ```
+
+---
+
+## 📊 Monitoring & Observability
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus Grafana"/>
+
+</div>
+
+Focused on building systems that are not only deployed, but also **observable, maintainable, and reliable**.
+
+---
+
+## 🔄 Agile Development
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Agile-22C55E?style=for-the-badge" alt="Agile"/>
+<img src="https://img.shields.io/badge/Scrum-0EA5E9?style=for-the-badge" alt="Scrum"/>
+<img src="https://img.shields.io/badge/Continuous%20Improvement-7C3AED?style=for-the-badge" alt="Continuous Improvement"/>
+
+</div>
+
+```text
+📋 Sprint Planning
+       ↓
+🤝 Collaboration
+       ↓
+🛠️ Development
+       ↓
+🧪 Testing
+       ↓
+🚀 Delivery
+       ↓
+🔁 Continuous Improvement
+```
+
+---
+
+## 🚀 What I Build
+
+| Area               | Technologies                      |
+| ------------------ | --------------------------------- |
+| 🧠 AI / ML         | Python • PyTorch • TensorFlow     |
+| ☁️ Cloud           | AWS                               |
+| 🏗️ IaC            | Terraform                         |
+| 🐳 Containers      | Docker                            |
+| ☸️ Orchestration   | Kubernetes                        |
+| 🔄 CI/CD           | GitHub Actions • Jenkins • GitLab |
+| 🐧 Systems         | Linux                             |
+| 📊 Monitoring      | Prometheus • Grafana              |
+| 🔀 Version Control | Git • GitHub                      |
+| 🔁 Methodology     | Agile • Scrum                     |
 
 ---
 
@@ -130,91 +173,66 @@ I enjoy turning ideas into **real-world AI solutions**, deploying them through m
 
 ### 🤖 AI / ML Application
 
-> Intelligent application powered by machine learning models and automated deployment workflows.
+Building intelligent applications using machine learning models with a focus on practical, scalable solutions.
 
-`Python` `Machine Learning` `AI` `Docker`
-
----
-
-### 🐳 ML Model Deployment
-
-> Containerized machine learning application designed for reproducible and scalable deployment.
-
-`Docker` `Python` `Linux` `Cloud`
+**Stack:** `Python` `Machine Learning` `AI` `Docker`
 
 ---
 
-### ☁️ Cloud-Native AI Platform
+### 🐳 Containerized ML Application
 
-> Deploying intelligent applications using cloud infrastructure, automation, and modern DevOps practices.
+Packaging machine learning applications into reproducible containers for consistent development and deployment.
 
-`AWS` `Docker` `Terraform` `CI/CD`
-
----
-
-### 🔄 MLOps / CI-CD Pipeline
-
-> Automated workflow for building, testing, packaging, and deploying ML applications.
-
-`GitHub Actions` `Docker` `Python` `AWS`
+**Stack:** `Docker` `Linux` `Python` `Cloud`
 
 ---
 
-## 🌐 AI + Cloud + DevOps
+### ☁️ Cloud-Native AI Deployment
+
+Deploying AI/ML workloads on cloud infrastructure with automated CI/CD workflows.
+
+**Stack:** `AWS` `Docker` `Terraform` `CI/CD`
+
+---
+
+### ⚙️ MLOps Pipeline
+
+Automating the lifecycle of machine learning applications from development and testing to deployment and monitoring.
+
+**Stack:** `Python` `Docker` `GitHub Actions` `AWS`
+
+---
+
+## 🎯 Current Learning Journey
 
 <div align="center">
 
 ```text
-                    🧠 AI / ML
-                       │
-                       ▼
-                 Model Development
-                       │
-                       ▼
-                  📦 Container
-                       │
-                       ▼
-                 ⚙️ CI / CD
-                       │
-                       ▼
-                  ☁️ Cloud
-                       │
-                       ▼
-                 ☸️ Kubernetes
-                       │
-                       ▼
-              📊 Monitor & Improve
-```
-
-**Building intelligent systems isn't just about models —
-it's about making them reliable, scalable, and production-ready.**
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-<div align="center">
-
-```text
-Machine Learning
-       ↓
-Deep Learning
-       ↓
-AI Applications
-       ↓
-MLOps
-       ↓
-Docker & Kubernetes
-       ↓
-AWS & Terraform
-       ↓
-CI/CD Automation
-       ↓
-Observability
-       ↓
-Production AI
+           🧠 AI / ML
+               │
+               ▼
+          🤖 Deep Learning
+               │
+               ▼
+             🔄 MLOps
+               │
+               ▼
+          🐳 Docker
+               │
+               ▼
+         ☸️ Kubernetes
+               │
+               ▼
+            ☁️ AWS
+               │
+               ▼
+          🏗️ Terraform
+               │
+               ▼
+       📊 Observability
+               │
+               ▼
+       🚀 Production AI
 ```
 
 </div>
@@ -225,56 +243,64 @@ Production AI
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=doombits&theme=dark&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" height="170"/>
+<img src="https://streak-stats.demolab.com/?user=doombits&theme=dark&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" height="170" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=doombits&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=doombits&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="95%" alt="GitHub Activity Graph"/>
 
 </div>
 
 ---
 
-## 🧩 Engineering Philosophy
+## 💡 Engineering Philosophy
 
 <div align="center">
 
-### **"Build intelligent. Deploy reliably. Improve continuously."**
+### 🧠 Think
 
-<br/>
+**Understand the problem**
 
-🧠 **Learn**
+↓
 
-→
+### 🛠️ Build
 
-🛠️ **Build**
+**Create the solution**
 
-→
+↓
 
-⚙️ **Automate**
+### ⚙️ Automate
 
-→
+**Remove repetitive work**
 
-☁️ **Deploy**
+↓
 
-→
+### ☁️ Deploy
 
-📊 **Monitor**
+**Ship to production**
 
-→
+↓
 
-🚀 **Scale**
+### 📊 Monitor
+
+**Measure & observe**
+
+↓
+
+### 🚀 Improve
+
+**Iterate continuously**
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Connect
 
 <div align="center">
 
 <a href="https://github.com/doombits">
-<img src="https://img.shields.io/badge/GitHub-doombits-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-doombits-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
@@ -283,12 +309,12 @@ Production AI
 
 <div align="center">
 
-### ⚡ AI • Cloud • DevOps • Agile
+### ⚡ AI • ML • Cloud • DevOps • Agile
 
-**Building the future, one intelligent system at a time.**
+**Building intelligent systems. Automating delivery. Scaling ideas.**
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:161B22,100:0D1117&height=130&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:161B22,100:0D1117&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
