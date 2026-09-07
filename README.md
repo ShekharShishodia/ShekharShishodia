@@ -1,250 +1,183 @@
-<div align="center">
+# 👋 Hi, I'm Shekhar Shishodia
 
-# 🧠 SHEKHAR SHISHODIA
+### B.Tech CSE Student @ Lovely Professional University | AI/ML Enthusiast
 
-### AI & ML Engineer
+> **Learning. Building. Solving. Creating Impact. 🚀**
 
-**Artificial Intelligence • Machine Learning • Cloud • DevOps • Agile**
+I’m a Computer Science student passionate about **Artificial Intelligence, Machine Learning, Data, and technology-driven problem solving**.
 
-<br>
+I enjoy turning real-world problems into practical software solutions and continuously improving my technical skills by **learning through projects and hands-on development**.
 
-<img src="https://img.shields.io/badge/AI%20%26%20ML-ENGINEER-7C3AED?style=for-the-badge" alt="AI and ML Engineer">
-<img src="https://img.shields.io/badge/CLOUD-AWS-00C2FF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud">
-<img src="https://img.shields.io/badge/DEVOPS-AUTOMATION-0EA5E9?style=for-the-badge&logo=docker&logoColor=white" alt="DevOps">
-<img src="https://img.shields.io/badge/AGILE-SCRUM-22C55E?style=for-the-badge" alt="Agile Scrum">
-
-<br><br>
-
-<a href="https://github.com/doombits">
-<img src="https://img.shields.io/badge/GitHub-doombits-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-</div>
+- 🔭 Currently working on **AI/ML and real-world problem-solving projects**
+- 🤖 Interested in **Artificial Intelligence & Machine Learning**
+- 💡 Focused on building **practical and meaningful solutions**
+- 🧠 Improving my **problem-solving and programming skills**
+- 📊 Exploring **Data, Databases & Cloud Technologies**
+- 🚀 Open to **Internship Opportunities**
+- 📚 Always learning something new
 
 ---
 
-## 👋 About Me
+## 🚀 What I Like Building
 
-I'm **Shekhar Shishodia**, an **AI & ML Engineer** passionate about building intelligent, scalable, and production-ready systems.
+I’m particularly interested in projects that use technology to solve **real-life problems**, rather than building projects only for demonstration.
 
-I work across **AI/ML, Cloud, DevOps, automation, and Agile development**, connecting machine learning with reliable software infrastructure.
+### My approach
 
-> 🧠 **AI/ML** → 🐳 **Containerize** → ⚙️ **Automate** → ☁️ **Deploy** → 📊 **Monitor** → 🚀 **Scale**
+**Real Problem → Data → Intelligence → Solution → Impact**
 
----
-
-## 🧠 AI & Machine Learning
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="Python PyTorch TensorFlow">
-
-</div>
-
-* 🤖 Machine Learning
-* 🧠 Artificial Intelligence
-* 📊 Data Processing
-* 🔬 Model Development
-* 🚀 Model Deployment
-* ⚙️ MLOps
-* 🔄 ML Automation
+I focus on understanding the problem first, then using programming, data, AI/ML and software technologies to develop practical solutions.
 
 ---
 
-## ☁️ Cloud Engineering
+# 💻 Featured Project
 
-<div align="center">
+## 🏥 Opti-Reach — AI-Based Rural Healthcare Optimization
 
-<img src="https://skillicons.dev/icons?i=aws,terraform" alt="AWS Terraform">
+An AI-driven healthcare optimization system designed to help improve the planning and prioritization of healthcare services for underserved rural areas.
 
-</div>
+### What I worked on:
 
-**AWS • Infrastructure as Code • Cloud Deployment • Scalable Infrastructure**
+- 🤖 Used **Machine Learning** to prioritize villages based on multiple factors
+- 📊 Considered **disease index, population density, elderly population and healthcare-center distance**
+- 🧬 Implemented a **Genetic Algorithm** for route optimization
+- 🗺️ Optimized **doctor scheduling and healthcare camp routes**
+- ⚙️ Developed a **Flask REST API**
+- 🌐 Built a **role-based web dashboard**
+- 🎯 Designed a **multi-objective fitness function**
+- 🔄 Implemented Genetic Algorithm techniques including:
+  - Tournament Selection
+  - Ordered Crossover
+  - Mutation
+  - Elitism
 
----
+### Technologies
 
-## ⚙️ DevOps & Automation
+`Python` `Machine Learning` `Genetic Algorithm` `Flask` `HTML` `CSS` `JavaScript` `Data Analysis`
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,docker,kubernetes,githubactions,jenkins,gitlab" alt="Linux Git GitHub Docker Kubernetes GitHub Actions Jenkins GitLab">
-
-</div>
-
-**Linux • Docker • Kubernetes • CI/CD • GitHub Actions • Jenkins • GitLab**
-
----
-
-## 📊 Monitoring
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus Grafana">
-
-</div>
-
-**Observability • Monitoring • Performance • Reliability**
+> **Goal:** Use AI and optimization techniques to make rural healthcare planning more efficient and accessible.
 
 ---
 
-## 🔄 Agile
+# 🧠 Technical Skills
 
-<div align="center">
+### 🤖 AI / Machine Learning
 
-<img src="https://img.shields.io/badge/AGILE-22C55E?style=for-the-badge" alt="Agile">
-<img src="https://img.shields.io/badge/SCRUM-0EA5E9?style=for-the-badge" alt="Scrum">
-<img src="https://img.shields.io/badge/CONTINUOUS%20IMPROVEMENT-7C3AED?style=for-the-badge" alt="Continuous Improvement">
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-</div>
-
-**Sprint Planning • Collaboration • Iterative Development • Continuous Improvement**
-
----
-
-## 🚀 Tech Stack
-
-<div align="center">
-
-|    🧠 AI / ML    |       ☁️ Cloud       |  ⚙️ DevOps |        🔄 Agile        |
-| :--------------: | :------------------: | :--------: | :--------------------: |
-|      Python      |          AWS         |   Docker   |          Scrum         |
-|      PyTorch     |       Terraform      | Kubernetes |     Sprint Planning    |
-|    TensorFlow    | Cloud Infrastructure |    CI/CD   |      Collaboration     |
-| Machine Learning |   Cloud Deployment   |    Linux   | Continuous Improvement |
-|       MLOps      |      Scalability     | Monitoring |     Agile Delivery     |
-
-</div>
+- Machine Learning
+- Linear Regression
+- Data Analysis
+- Feature-based prioritization
+- Genetic Algorithms
+- Optimization Techniques
+- AI-driven problem solving
 
 ---
 
-## 🔥 Featured Projects
+### 💻 Programming
 
-### 🤖 AI / ML Application
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-Intelligent application built using machine learning with a focus on practical and scalable AI solutions.
-
-`Python` `Machine Learning` `AI`
-
----
-
-### 🐳 Containerized ML Application
-
-Machine learning application packaged with Docker for reproducible and consistent deployment.
-
-`Python` `Docker` `Linux`
+- Python
+- Java
+- C++
+- Object-Oriented Programming
+- Problem Solving
+- Programming Fundamentals
 
 ---
 
-### ☁️ Cloud-Native AI Deployment
+### 📚 Data Structures & Algorithms
 
-Deploying AI/ML applications using cloud infrastructure and automated CI/CD workflows.
+![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-1F2937?style=for-the-badge)
 
-`AWS` `Docker` `Terraform`
+- Arrays
+- Strings
+- Linked Lists
+- Stacks & Queues
+- Trees
+- Searching & Sorting
+- Basic Algorithmic Problem Solving
+- Complexity Analysis
+
+> Currently working on improving my DSA and competitive problem-solving skills.
 
 ---
 
-### ⚙️ MLOps Pipeline
+### 🗄️ Databases
 
-Automated workflow for building, testing, packaging, deploying, and monitoring ML applications.
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-`Python` `Docker` `GitHub Actions` `AWS`
+- Database Management Systems
+- SQL
+- Relational Databases
+- Database Fundamentals
+- Data Organization
 
 ---
 
-## 🎯 Current Focus
+### 🌐 Web & Backend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+- HTML
+- CSS
+- JavaScript
+- Flask
+- REST APIs
+- Role-Based Web Applications
+
+---
+
+### ☁️ Data & Cloud Technologies
+
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+- Data Platforms
+- Cloud Fundamentals
+- Oracle Cloud Infrastructure
+- Data Technologies
+- Database Technologies
+
+---
+
+### 🛠️ Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- REST APIs
+
+---
+
+# 🎯 Problem-Solving Mindset
+
+I believe good technology starts with a **good understanding of the problem**.
+
+My focus is on:
 
 ```text
-🧠 Artificial Intelligence
+Understand the Problem
         ↓
-🤖 Machine Learning
+Analyze the Data
         ↓
-🔄 MLOps
+Design the Solution
         ↓
-🐳 Docker
+Build the Project
         ↓
-☸️ Kubernetes
+Test & Improve
         ↓
-☁️ AWS
-        ↓
-🏗️ Terraform
-        ↓
-⚙️ CI/CD
-        ↓
-📊 Monitoring
-        ↓
-🚀 Production AI
-```
-
----
-
-## 💡 Engineering Philosophy
-
-<div align="center">
-
-### 🧠 THINK
-
-Understand the problem
-
-⬇️
-
-### 🛠️ BUILD
-
-Create the solution
-
-⬇️
-
-### ⚙️ AUTOMATE
-
-Eliminate repetitive work
-
-⬇️
-
-### ☁️ DEPLOY
-
-Ship reliable systems
-
-⬇️
-
-### 📊 MONITOR
-
-Measure everything
-
-⬇️
-
-### 🚀 IMPROVE
-
-Keep learning and evolving
-
-</div>
-
----
-
-## 📈 GitHub
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=doombits&theme=dark&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" height="170" alt="GitHub Streak">
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=doombits&bg_color=0D1117&color=A78BFA&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="95%" alt="GitHub Activity">
-
-</div>
-
----
-
-## 🌐 Connect
-
-<div align="center">
-
-<a href="https://github.com/doombits">
-<img src="https://img.shields.io/badge/GitHub-doombits-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<br><br>
-
-### ⚡ AI • ML • Cloud • DevOps • Agile
-
-**Building intelligent systems. Automating delivery. Scaling ideas.**
-
-</div>
+Create Real-World Impact
